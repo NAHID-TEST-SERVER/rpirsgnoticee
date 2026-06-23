@@ -1,0 +1,6 @@
+{
+  "name": "Rajshahi Polytechnic Institute Rover Scout Group - Smart List Management System",
+  "description": "A single-file, offline-capable list management system for the Rover Scout Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
